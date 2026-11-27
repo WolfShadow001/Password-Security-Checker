@@ -21,3 +21,12 @@ body {
   font-size: 20px;
   font-family: monospace;
 }
+
+#scanBtn {
+  background-color: black;
+  border: none;
+  outline: none;
+  color: white;
+  height: 50px;
+  width: 100px;
+}
