@@ -3,10 +3,10 @@ body {
 }
 
 #headings {
-  #h1 {
+  h1 {
     display: flex;
     justify-content: center;
-    color: rgb(255,255,255)
+    text-color: rgb(255,255,255)
   }
 }
 
