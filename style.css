@@ -24,8 +24,8 @@ body {
 
 #scanBtn {
   background-color: black;
-  border: none;
-  outline: none;
+  border: white;
+  outline: white;
   color: white;
   height: 50px;
   width: 100px;
